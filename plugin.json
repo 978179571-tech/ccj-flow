@@ -1,0 +1,18 @@
+{
+  "name": "ccj-flow",
+  "displayName": "CCJ Flow 个人素材工作流",
+  "version": "1.0.0",
+  "description": "Lightweight personal extension layer on top of WeZZard/antigravity-flow for Google Flow asset generation: photorealistic Chinese prompts, zero-credit Nano Banana 2.1 (Thinking: High) rapid image picking, Omni 1.2 Flash 720p via Video -> Ingredients multi-reference generation, pragmatic frame QA, and structured archiving.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 ccj-flow 帮我直接出 3 组真实感产品棚拍图，按 0 积分联系表给我挑图归档",
+    "用 ccj-flow 基于这批产品高清原图生成 4 条 9:16 多参考图视频素材，先按纯文本对齐提示词总表与预算",
+    "用 ccj-flow 快出 2 条无产品高真实感生活方式空镜视频（4s），抽帧验片后归档到指定目录"
+  ],
+  "author": {
+    "name": "978179571-tech",
+    "url": "https://github.com/978179571-tech"
+  },
+  "homepage": "https://github.com/978179571-tech/ccj-flow",
+  "repository": "https://github.com/978179571-tech/ccj-flow"
+}
