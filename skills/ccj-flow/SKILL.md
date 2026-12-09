@@ -4,13 +4,13 @@ description: >-
   Lightweight personal Google Flow asset-generation extension layer built on top of
   WeZZard/antigravity-flow. Use when generating standalone photorealistic images or
   video clips directly in Google Flow (product shots, lifestyle B-roll, narrative
-  scenes, posters/covers, 3D concepts) with pure-Chinese prompts, zero-credit Nano
-  Banana 2.1 (Thinking: High) rapid image contact sheets, Omni 1.2 Flash 720p via
+  scenes, posters/covers, 3D concepts) with pure-Chinese prompts, Nano Banana 3
+  (Thinking: High) rapid image contact sheets, Omni 1.2 Flash 720p via
   Video -> Ingredients multi-reference workflows, pragmatic frame inspection, and
   structured local archiving.
 ---
 
-# CCJ Flow 个人 Google Flow 素材生成工作流（v1.0 · 轻量延伸层）
+# CCJ Flow 个人 Google Flow 素材生成工作流（v1.1 · 轻量延伸层）
 
 一套构建在 [`antigravity-flow`](https://github.com/WeZZard/antigravity-flow) 之上的**独立轻量化个人 Google Flow 出素材 Skill**，专注于直接在 Agent 里高效产出真实感图片与视频素材（不绑定任何后期剪辑或配音流水线）。
 
@@ -32,15 +32,15 @@ description: >-
 
 ## 二、3 条出素材通道（按任务自动分流）
 
-### 通道 1 · 纯生图（0 积分极速挑图）
+### 通道 1 · 纯生图（极速挑图）
 - **触发条件**：用户只需要出图（产品棚拍、场景首帧、封面海报、微距/3D 概念图等）。
-- **流程**：只要需求清晰，**无需冗长前置审批，直接 0 积分批量出图** → 拼编号联系表发给用户挑图或定向改图。
-- **默认参数**：模型锁定 **`Nano Banana 2.1`** + **`Thinking: High`**（`0 credits`），默认 **`x2`** 择优，下载 **`1K Original size`（0 credits）** 并放大核验。
+- **默认参数**：模型锁定 **`Nano Banana 3`**（若界面支持 **`Thinking: High`** 则开启），默认 **`x2`** 择优，下载 **`1K Original size`（0 credits）** 并放大核验。
+- **流程与积分守门**：每次生成前核对实时 `Generating will use <N> credits`——若当前账户为 `0 credits` 且需求清晰，**无需冗长前置审批，直接批量出图**拼编号联系表给用户挑/改；若实时需消耗积分，或 `Nano Banana 3` 在界面不可用，**立即暂停汇报实时单价/可用模型，等用户确认后再启动**（严禁静默降级）。
 - **多原图参考挂载**：需锁定真实包装、尺寸与形状时，从 `Uploads` 挂载官方清晰正面图及多角度/手持比例原图；完整闭合盒装/瓶装镜头**严禁混挂开盖局部图**（防模型“吃盖”）。
 
 ### 通道 2A · 带产品 / 强可控生视频（默认主力 · 路线 B）
 1. **纯文本总表确认**：先列出极简分镜表（每镜含：**纯中文生图提示词** + **秒级分段纯中文生视频提示词** + **参考图挂载顺序** + **最短够用秒数 `4s / 6s`** + **积分预算**），经用户确认再启动。
-2. **0 积分首帧验收**：先按通道 1 产出定妆首帧并拼联系表发用户确认（不满意 0 积分定向重抽）。
+2. **首帧定妆验收**：先按通道 1（`Nano Banana 3`）产出定妆首帧并拼联系表发用户确认（不满意定向重抽）。
 3. **整批自动顺跑生视频**：首帧确认后，直接整批自动执行全部镜头的视频生成（仅遇登录/CAPTCHA/积分异常或单镜重抽满 2 次仍不达标时暂停）：
    - **路线与挂载顺序**：锁定 **`Mode: Video` → `Ingredients`（多参考图生视频）**；**参考图 1 = 审定首帧图**（定开场场景、机位与光影），**参考图 2~N = 官方高清产品原图**（多角度/手持比例图锁真实尺寸、形状与清晰包装原文）。
    - **模型与规格铁律**：锁定 **`Omni 1.2 Flash`** · **`720p`** · **`x1`** · **最短够用秒数（`4s / 6s`）**；每次生成前核对实时 `Generating will use <N> credits`。

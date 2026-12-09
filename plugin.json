@@ -1,8 +1,8 @@
 {
   "name": "ccj-flow",
   "displayName": "CCJ Flow 个人素材工作流",
-  "version": "1.0.0",
-  "description": "Lightweight personal extension layer on top of WeZZard/antigravity-flow for Google Flow asset generation: photorealistic Chinese prompts, zero-credit Nano Banana 2.1 (Thinking: High) rapid image picking, Omni 1.2 Flash 720p via Video -> Ingredients multi-reference generation, pragmatic frame QA, and structured archiving.",
+  "version": "1.1.0",
+  "description": "Lightweight personal extension layer on top of WeZZard/antigravity-flow for Google Flow asset generation: photorealistic Chinese prompts, Nano Banana 3 (Thinking: High) rapid image picking, Omni 1.2 Flash 720p via Video -> Ingredients multi-reference generation, pragmatic frame QA, and structured archiving.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "用 ccj-flow 帮我直接出 3 组真实感产品棚拍图，按 0 积分联系表给我挑图归档",
